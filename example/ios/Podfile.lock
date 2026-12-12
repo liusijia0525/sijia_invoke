@@ -1,0 +1,29 @@
+PODS:
+  - Flutter (1.0.0)
+  - sijia_base_kit (0.0.1):
+    - Flutter
+  - sijia_invoke (0.0.1):
+    - Flutter
+    - sijia_base_kit
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - sijia_base_kit (from `.symlinks/plugins/sijia_base_kit/ios`)
+  - sijia_invoke (from `.symlinks/plugins/sijia_invoke/ios`)
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  sijia_base_kit:
+    :path: ".symlinks/plugins/sijia_base_kit/ios"
+  sijia_invoke:
+    :path: ".symlinks/plugins/sijia_invoke/ios"
+
+SPEC CHECKSUMS:
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  sijia_base_kit: 52e2d6c5b9303d220d1d7c0263410fa8666a070b
+  sijia_invoke: 6a9066beef43475f42a170f0bdc2a4a9e8ed3a4e
+
+PODFILE CHECKSUM: f79da7aa68b730b419cb3ffdd2365112f6df6a04
+
+COCOAPODS: 1.16.2

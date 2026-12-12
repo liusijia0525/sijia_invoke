@@ -1,0 +1,29 @@
+PODS:
+  - FlutterMacOS (1.0.0)
+  - sijia_base_kit (0.0.1):
+    - FlutterMacOS
+  - sijia_invoke (0.0.1):
+    - FlutterMacOS
+    - sijia_base_kit
+
+DEPENDENCIES:
+  - FlutterMacOS (from `Flutter/ephemeral`)
+  - sijia_base_kit (from `Flutter/ephemeral/.symlinks/plugins/sijia_base_kit/macos`)
+  - sijia_invoke (from `Flutter/ephemeral/.symlinks/plugins/sijia_invoke/macos`)
+
+EXTERNAL SOURCES:
+  FlutterMacOS:
+    :path: Flutter/ephemeral
+  sijia_base_kit:
+    :path: Flutter/ephemeral/.symlinks/plugins/sijia_base_kit/macos
+  sijia_invoke:
+    :path: Flutter/ephemeral/.symlinks/plugins/sijia_invoke/macos
+
+SPEC CHECKSUMS:
+  FlutterMacOS: d0db08ddef1a9af05a5ec4b724367152bb0500b1
+  sijia_base_kit: 0448f80f774054f6d965bc173ab4eb05c6327fa1
+  sijia_invoke: 16d827d19f1ea94944c6753ca8182370efe169a1
+
+PODFILE CHECKSUM: d6b0d3882a0e3b249b511a67b8f45997b7cc1f1c
+
+COCOAPODS: 1.16.2

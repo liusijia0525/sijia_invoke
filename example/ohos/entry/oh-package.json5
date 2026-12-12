@@ -1,0 +1,13 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "Please describe the basic information.",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "sijia_invoke": "file:../../../ohos",
+    "sijia_base_kit": "file:../har/sijia_base_kit.har",
+    "@ohos/flutter_ohos": "har/flutter.har"
+  }
+}
