@@ -1,0 +1,54 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "/Users/sijia/Documents/Workspace/LiuSJ-GitHub/sijia_invoke/example/ohos/Certificate/sijia_keystore.p12",
+          "storePassword": "00000019964C195DC8AE1A0E06370D4D97525316B0ABA99741ADC856FFDC62AF5274C58ADF382AB03E",
+          "keyAlias": "sijia_keystore",
+          "keyPassword": "00000019469EC4D244D0B6B8553472B996B07AF537958FA1FB87D2A7539ABD9CC277069157D5A6BD2A",
+          "signAlg": "SHA256withECDSA",
+          "profile": "/Users/sijia/Documents/Workspace/LiuSJ-GitHub/sijia_invoke/example/ohos/Certificate/Debug/sijia_invoke_example_debug.p7b",
+          "certpath": "/Users/sijia/Documents/Workspace/LiuSJ-GitHub/sijia_invoke/example/ohos/Certificate/sijia_invoke_example_debug.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "runtimeOS": "HarmonyOS",
+        "compatibleSdkVersion": "5.1.0(18)",
+        "targetSdkVersion": "6.0.0(20)"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "flutter_plugin",
+      "srcPath": "./flutter_plugin",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "module": {
+    "name": "sijia_invoke",
+    "type": "har",
+    "deviceTypes": [
+      "default",
+      "tablet",
+      "2in1"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "sijia_invoke",
+  "version": "1.0.0",
+  "description": "Please describe the basic information.",
+  "main": "index.ets",
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@ohos/flutter_ohos": "file:./har/flutter.har",
+    "sijia_base_kit": "file:../har/sijia_base_kit.har",
+    "libsijia_invoke.so": "file:./src/main/cpp/types/libsijia_invoke"
+  }
+}
