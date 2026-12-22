@@ -11,7 +11,7 @@
           "keyPassword": "00000019469EC4D244D0B6B8553472B996B07AF537958FA1FB87D2A7539ABD9CC277069157D5A6BD2A",
           "signAlg": "SHA256withECDSA",
           "profile": "/Users/sijia/Documents/Workspace/LiuSJ-GitHub/sijia_invoke/example/ohos/Certificate/Debug/sijia_invoke_example_debug.p7b",
-          "certpath": "/Users/sijia/Documents/Workspace/LiuSJ-GitHub/sijia_invoke/example/ohos/Certificate/sijia_invoke_example_debug.cer"
+          "certpath": "/Users/sijia/Documents/Workspace/LiuSJ-GitHub/sijia_invoke/example/ohos/Certificate/Debug/sijia_invoke_example_debug.cer"
         }
       }
     ],
