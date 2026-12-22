@@ -54,7 +54,7 @@ build/
 **/build-profile.local.json5
 
 # Tooling caches and dependencies
-**/sijia_*/
+**/sijia-*/
 **/.hvigor/
 **/.gradle/
 **/.preview/
