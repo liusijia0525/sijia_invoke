@@ -4,7 +4,7 @@
   "description": "Please describe the basic information.",
   "main": "index.ets",
   "author": "",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "dependencies": {
     "@ohos/flutter_ohos": "file:./har/flutter.har",
     "sijia_base_kit": "file:../har/sijia_base_kit.har",
